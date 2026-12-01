@@ -14,7 +14,7 @@ export class PrismaQuestionMapper {
       bestAnswerId: raw.bestAnswerId ? new UniqueEntityID(raw.bestAnswerId) : null,
       slug: Slug.create(raw.slug),
       updatedAt: raw.updatedAT
-    })
+    }, new UniqueEntityID(raw.id))
   }
 
 
